@@ -31,7 +31,7 @@ function App() {
 
   // --- AXIOS CONFIGURATION ---
   const axiosInstance = axios.create({
-    baseURL: 'http://localhost:5000/api',
+    baseURL: 'https://task-manager-api-ps.onrender.com/api', // Render API Link
     headers: { Authorization: `Bearer ${token}` }
   });
 
