@@ -42,7 +42,9 @@ function App() {
     try {
       const url = isLoginView ? '/login' : '/register';
       const payload = isLoginView ? { email, password } : { name, email, password };
-      const response = await axios.post(`http://localhost:5000/api${url}`, payload);
+      
+    
+      const response = await axiosInstance.post(url, payload);
 
       if (isLoginView) {
         setToken(response.data.token);
